@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- ===================================================== -->
+<!-- 🧠 HEAD START — COPY -->
+<!-- ===================================================== -->
+
+<meta charset="UTF-8">
+<title>3/4 Sounds Blending Game: Space Bug</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- ===================================================== -->
+<!-- 🧠 HEAD END -->
+<!-- ===================================================== -->
+
+</head>
+
+<body>
+
+
+<!-- ===================================================== -->
+<!-- 🟩 HEADER START — COPY -->
+<!-- ===================================================== -->
+
+<header>
+
+  <h1>3/4 Sounds Blending Game: Space Bug</h1>
+
+  <div class="button-row">
+
+    <button id="shuffleBtn">Shuffle</button>
+    <button id="prevWordBtn">← Previous</button>
+    <button id="nextWordBtn">Next →</button>
+    <button id="mainMenuBtn">Back to Main Menu</button>
+
+    <select id="animalSelector">
+      <option value="🦋">🦋 Butterfly</option>
+      <option value="🐌">🐌 Snail</option>
+      <option value="🐛">🐛 Caterpillar</option>
+      <option value="🐝">🐝 Bee</option>
+      <option value="🐞">🐞 Ladybug</option>
+    </select>
+  </div>
+
+</header>
+
+<!-- ===================================================== -->
+<!-- 🟩 HEADER END -->
+<!-- ===================================================== -->
+
+
+
+<!-- ===================================================== -->
+<!-- 🟦 MAIN LAYOUT START — COPY -->
+<!-- ===================================================== -->
+
+<div id="game-container">
+
+
+<!-- ===================================================== -->
+<!-- ⭐ PHONICS ENGINE — SPINWHEEL VERSION -->
+<!-- ===================================================== -->
+
+<div id="left-panel">
+
+  <!-- 🖼 IMAGE -->
+  <img id="image" src="" alt="word image">
+
+  <!-- 🔤 LETTER BUTTONS -->
+  <div id="letters"></div>
+
+  <!-- 🔊 BLEND BUTTON -->
+  <button id="blendBtn" disabled>
+    Blend
+  </button>
+
+</div>
+
+<!-- ===================================================== -->
+<!-- ⭐ END PHONICS ENGINE -->
+<!-- ===================================================== -->
+
+
+<!-- ===================================================== -->
+<!-- 🎮 GAME ENGINE START — HIDE & SEEK -->
+<!-- ===================================================== -->
+
+<div id="right-panel">
+
+  <!-- 📝 INSTRUCTION -->
+  <div id="instructionText"></div>
+
+  <!-- 🧮 SCOREBOARD -->
+  <div class="scoreboard">
+
+    <!-- 🐶 DOG TEAM -->
+    <div id="dogTeam" class="team dog active">
+      <span class="team-emoji">🐶</span>
+      <div id="dogPoints" class="goal"></div>
+    </div>
+
+    <!-- 🕸️ CATCH BUTTON -->
+    <button id="catchBtn">
+      <span class="web">🕸️</span>
+      <span>CATCH!</span>
+    </button>
+    
+    <!-- 🐯 TIGER TEAM -->
+    <div id="tigerTeam" class="team tiger">
+      <span class="team-emoji">🐯</span>
+      <div id="tigerPoints" class="goal"></div>
+    </div>
+
+  </div>
+
+  <!-- 🌲 GAME AREA -->
+  <div id="game-area">
+
+    <!-- 🟩 TILE GRID (BACKGROUND) -->
+    <div id="forestGrid"></div>
+
+    <!-- 🐾 FLOATING ANIMAL LAYER (NEW) -->
+    <div id="animalLayer"></div>
+  </div>
+  
+</div>
+
+
+<!-- ===================================================== -->
+<!-- 🎮 GAME ENGINE END -->
+<!-- ===================================================== -->
+
+
+</div>
+
+<!-- ===================================================== -->
+<!-- 🟦 MAIN LAYOUT END -->
+<!-- ===================================================== -->
+
+<!-- ===================================================== -->
+<!-- 📜 SCRIPT START — COPY -->
+<!-- ===================================================== -->
+
+<script src="game.js"></script>
+
+<!-- ===================================================== -->
+<!-- 📜 SCRIPT END -->
+<!-- ===================================================== -->
+
+
+</body>
+</html>
